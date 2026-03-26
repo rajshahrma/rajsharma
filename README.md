@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Building thoughtful software where <b>logic</b>, <b>scale</b>, and <b>people</b> meet.
+  Building thoughtful software where <b>logic</b>, <b>scale</b>, and <b>people</b>  meet.
 </p>
 
 <p align="center">
